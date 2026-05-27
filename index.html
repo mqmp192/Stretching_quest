@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>스트레칭 미션 앱</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app-container">
+        <header>
+            <h1>🍃 스트레칭 미션 앱</h1>
+            <p class="subtitle">모니터·전공책 보느라 고생한 나를 위한 작은 쉼표</p>
+        </header>
+
+        <main class="card">
+            <div class="mission-box">
+                <p id="mission-text" class="placeholder-text">아래 버튼을 눌러 오늘 첫 스트레칭 미션을 받아보세요! 👇</p>
+            </div>
+            
+            <div class="button-group">
+                <button id="next-btn" class="btn btn-primary">새 미션 받기 ✨</button>
+                <button id="complete-btn" class="btn btn-success" disabled>미션 완료! 🎉</button>
+            </div>
+        </main>
+
+        <footer>
+            <div class="counter-box">
+                오늘의 스트레칭 횟수: <span id="count-number">0</span>회
+            </div>
+            <p class="notice">*이 앱은 생활습관 참고용입니다*.</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
